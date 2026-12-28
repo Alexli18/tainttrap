@@ -19,14 +19,14 @@ dependencies = [
 [project.optional-dependencies]
 cpu = [
     "onnxruntime==1.32.0",
-    "tokenizers==0.23.3",
+    "tokenizers==1.0.1",
     "numpy==2.5.3; python_version >= '3.12'",
     "numpy==2.3.5; python_version < '3.12'",
 ]
 # Conflicts with [cpu]; on Jetson install onnxruntime-gpu from the Jetson AI Lab index instead.
 gpu = [
     "onnxruntime-gpu==1.32.0",
-    "tokenizers==0.23.3",
+    "tokenizers==1.0.1",
     "numpy==2.5.3; python_version >= '3.12'",
     "numpy==2.3.5; python_version < '3.12'",
 ]
